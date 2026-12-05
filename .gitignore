@@ -1,0 +1,29 @@
+# Dependencies and generated output
+node_modules/
+build/
+dist/
+coverage/
+.expo/
+.gradle/
+.kotlin/
+.cxx/
+Pods/
+vendor/bundle/
+.tamagui/
+artifacts/
+
+# Local tools and worktrees
+.idea/
+.kilo/
+.continue/
+.claude/
+
+# Local environment and logs
+.env
+.env.*
+!.env.example
+!.env.sample
+local.properties
+*.log
+.DS_Store
+Thumbs.db
